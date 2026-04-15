@@ -1,0 +1,40 @@
+name: ksn_customer_app
+description: One Deal Service - Customer Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP calls to FastAPI backend
+  http: ^1.2.0
+
+  # Save login session (user phone)
+  shared_preferences: ^2.2.2
+
+  # Map picker (location pin on map)
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+
+  # Image picker (for ID proof in worker app)
+  image_picker: ^1.0.7
+
+  # Google Fonts (Nunito)
+  google_fonts: ^6.2.1
+
+  cupertino_icons: ^1.0.2
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+      - assets/images/profile.png
